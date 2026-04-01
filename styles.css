@@ -1,0 +1,45 @@
+#img_seja_raro {
+    height: 300px
+}
+
+.icones_footer {
+    height: 50px
+}
+
+#text_data {
+    font-size: 15px;
+}
+
+#menu_superior {
+    width: 97%;
+    height: 80px;
+    text-align: end;
+}
+
+.titulo_curso {
+    margin-bottom: 30px
+}
+
+.desc_curso {
+    margin-bottom: 50px;
+}
+
+.texto_footer {
+    margin-top: 20px;
+}
+
+.titulo {
+    font-size: 35px;
+}
+
+.form_campo {
+    margin: 10px 0 10px 0;
+}
+
+.form_botoes {
+    margin: 20px 0 50px 0;
+}
+
+#form_contato {
+    margin-bottom: 50px;
+}
